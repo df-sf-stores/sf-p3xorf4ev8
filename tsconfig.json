@@ -1,0 +1,4 @@
+{
+  "extends": "@shopevy/storefront-core/tsconfig",
+  "include": ["next-env.d.ts", "src", "store.config.ts", "next.config.ts", ".next/types/**/*.ts"]
+}
