@@ -1,5 +1,5 @@
 {
-  "name": "@dripfunnel/storefront-template",
+  "name": "sf-p3xorf4ev8",
   "private": true,
   "license": "MIT",
   "type": "module",
@@ -11,7 +11,7 @@
     "check": "dripfunnel-check && tsc -p tsconfig.json"
   },
   "dependencies": {
-    "@shopevy/storefront-core": "workspace:*",
+    "@shopevy/storefront-core": "5.0.1",
     "lucide-react": "~1.63.0",
     "next": "^16.4.6",
     "react": "^19.3.0",
